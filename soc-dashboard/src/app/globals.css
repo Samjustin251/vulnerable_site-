@@ -1,0 +1,48 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: #020617;
+  --foreground: #e2e8f0;
+  --primary: #0ea5e9; /* Neon Blue */
+  --secondary: #f43f5e; /* Cyber Red */
+  --accent: #22d3ee; /* Cyan */
+  --container-bg: #0f172a80;
+  --container-border: #1e293b;
+}
+
+body {
+  color: var(--foreground);
+  background: var(--background);
+  font-family: 'Courier New', Courier, monospace; /* Cyber aesthetic */
+  margin: 0;
+  padding: 0;
+  overflow: hidden; /* App-like feel */
+  background-image: 
+    linear-gradient(rgba(14, 165, 233, 0.03) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(14, 165, 233, 0.03) 1px, transparent 1px);
+  background-size: 30px 30px;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: var(--background);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--container-border);
+  border-radius: 4px;
+}
+
+.glow-text {
+  text-shadow: 0 0 10px var(--primary);
+}
+
+.container-glass {
+  background: rgba(15, 23, 42, 0.6);
+  backdrop-filter: blur(8px);
+  border: 1px solid var(--container-border);
+}
